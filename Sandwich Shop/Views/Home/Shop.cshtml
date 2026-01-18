@@ -1,0 +1,17 @@
+﻿@model Sandwich_Shop.Models.Order
+
+<h2>Place Your Order</h2>
+
+<form asp-action="Shop" method="post">
+
+    <label>Sandwich type</label>
+    <input asp-for="SandwichName" placeholder="Chicken/Beef/Vegeterian." class="form-control" />
+
+    <label>Quantity</label>
+    <input asp-for="Quantity" placeholder="1/2/3/etc" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-primary">Submit Order</button>
+
+</form>

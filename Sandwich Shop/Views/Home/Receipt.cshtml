@@ -1,0 +1,13 @@
+﻿@model Sandwich_Shop.Models.Order
+
+<h2>Order Receipt</h2>
+
+<p><strong>Sandwich Type:</strong> @Model.SandwichName</p>
+
+<p><strong>Quantity:</strong> @Model.Quantity</p>
+
+<p><strong>Total Price:</strong> £@Model.TotalPrice</p>
+
+<br />
+
+<a asp-action="Shop" class="btn btn-secondary">New Order</a>
